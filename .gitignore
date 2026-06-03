@@ -1,0 +1,5 @@
+data/leads.csv
+*.log
+screenshots/
+.DS_Store
+Thumbs.db
